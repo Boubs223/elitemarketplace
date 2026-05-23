@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/style.css">
+    <title>EliteMarketPlace</title>
+</head>
+<body>
+
+    <header>
+        <h1>EliteMarketPlace</h1>
+        <div class="search-container">
+            <input type="text" placeholder="Que recherchez-vous ?">
+        </div>
+    </header>
+
+    <section class="categories">
+        <h2>Catégories</h2>
+        <div class="category-list">
+            <div class="cat-item"><span>📱</span> Électronique</div>
+            <div class="cat-item"><span>👕</span> Mode</div>
+            <div class="cat-item"><span>🏠</span> Maison</div>
+        </div>
+    </section>
+
+</body>
+</html>

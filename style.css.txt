@@ -1,0 +1,33 @@
+/* Design épuré */
+body { font-family: sans-serif; padding: 20px; }
+
+.search-container {
+    width: 90%;
+    margin: 20px auto;
+    padding: 15px;
+    background: #e2e8f0;
+    border-radius: 15px;
+}
+
+input {
+    border: none;
+    background: transparent;
+    width: 100%;
+    outline: none;
+}
+
+/* Liste des catégories horizontale */
+.category-list {
+    display: flex;
+    overflow-x: auto;
+    gap: 15px;
+    padding: 10px;
+}
+
+.cat-item {
+    background: #f8fafc;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    white-space: nowrap;
+}
